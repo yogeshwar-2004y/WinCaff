@@ -4,7 +4,7 @@
 
 **Keep your PC awake with one click.**
 
-A tiny, free system-tray utility that stops Windows from sleeping, dimming your screen, or starting the screensaver — inspired by the classic macOS *Caffeine* app.
+A tiny, free system-tray utility that stops Windows from sleeping, dimming your screen, or starting the screensaver — inspired by the Tomas Franzén
 
 </div>
 
