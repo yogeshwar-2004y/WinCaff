@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Caffeine</RootNamespace>
+    <AssemblyName>Caffeine</AssemblyName>
+    <Product>Caffeine for Windows</Product>
+    <Description>Keeps your PC from sleeping, dimming the display, or starting the screensaver.</Description>
+    <Version>1.0.0</Version>
+
+    <!-- Uncomment once you have created app.ico (see README) to give the .exe
+         a proper file/taskbar icon in Explorer. This is independent of the
+         tray icon, which is generated at runtime by IconFactory.cs. -->
+    <!-- <ApplicationIcon>app.ico</ApplicationIcon> -->
+
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+
+    <!-- ===== Single-file, self-contained, portable publish ===== -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+
+    <!-- Trimming is intentionally OFF. Windows Forms is not fully trim-safe
+         (some control/designer plumbing relies on reflection), and an
+         aggressively trimmed build can crash at runtime with no obvious
+         error. Only enable PublishTrimmed after you have manually verified
+         every menu, dialog, and icon path in the trimmed build. -->
+    <PublishTrimmed>false</PublishTrimmed>
+    <TrimMode>partial</TrimMode>
+
+    <InvariantGlobalization>true</InvariantGlobalization>
+
+    <!-- No console window behind the tray app -->
+    <StartupObject>Caffeine.Program</StartupObject>
+  </PropertyGroup>
+
+</Project>
